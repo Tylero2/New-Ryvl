@@ -1,0 +1,32 @@
+# Ryvl Agency SEO Foundation Update
+
+This package includes the SEO foundation fixes from the audit:
+
+- `vercel.json` for SPA routing / direct-link 404 fixes
+- `public/robots.txt`
+- `public/sitemap.xml`
+- Improved title tag and meta description
+- Open Graph / Twitter preview tags
+- LocalBusiness structured data
+- Local SEO copy already included in the React site
+
+## Upload Instructions
+
+Upload the contents of this folder to a fresh GitHub repo or replace the existing repo contents.
+
+Do not upload:
+- node_modules
+- dist
+- package-lock.json unless you generated it locally
+
+## Vercel Settings
+
+Framework: Vite  
+Build command: npm run build  
+Output directory: dist  
+Root directory: ./
+
+After deployment:
+1. Open https://ryvlagency.com/robots.txt
+2. Open https://ryvlagency.com/sitemap.xml
+3. Submit the sitemap in Google Search Console.
